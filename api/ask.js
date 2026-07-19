@@ -26,7 +26,7 @@ export default async function handler(req, res) {
           "Content-Type": "application/json",
         },
         body: JSON.stringify({
-          model: "nvidia/llama-3.1-nemotron-ultra-253b-v1:free",
+         model: "google/gemma-4-26b-a4b-it:free",
           messages: [{ role: "user", content: question }],
         }),
       }
